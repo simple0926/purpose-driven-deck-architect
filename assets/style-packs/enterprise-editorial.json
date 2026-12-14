@@ -1,0 +1,40 @@
+{
+  "pack_id": "enterprise-editorial",
+  "name": "政企稳重出版风 (Enterprise Editorial)",
+  "description": "面向政企投标、正式方案评审与成果验收：素白正统版面 + 深海蓝结构栏 + 砖红里程碑高亮，高可读性、兼容 Windows/WPS 原生字体。",
+  "motion_tier": "T1",
+  "brand": {
+    "bg": "#FFFFFF",
+    "surface": "#F4F6F9",
+    "ink": "#111827",
+    "muted": "#4B5563",
+    "primary": "#0F2942",
+    "accent": "#991B1B",
+    "border": "#CBD5E1",
+    "heading_font": "Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif",
+    "body_font": "Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif",
+    "mono_font": "Consolas, Menlo, monospace",
+    "logo_text": "SOLUTION PROPOSAL",
+    "safe_margin_px": 76
+  },
+  "style": {
+    "archetype": "政企出版风",
+    "max_words_per_slide": 90,
+    "min_whitespace_pct": 32,
+    "tone": "严谨、对齐打分点、边界清晰",
+    "do_rules": [
+      "使用清晰的双栏对比表与明确责任边界",
+      "保证对比度 >= 7:1 以适应线下投影仪"
+    ],
+    "dont_rules": [
+      "严禁暗黑荧光风或花哨 3D 旋转动画",
+      "严禁把正文烘培进图片导致甲方无法二次编辑"
+    ]
+  },
+  "layout": {
+    "cover_variant": "split-band",
+    "data_variant": "chart-top-strip-bottom",
+    "architecture_variant": "two-lane-swim"
+  },
+  "frozen_slides": {}
+}

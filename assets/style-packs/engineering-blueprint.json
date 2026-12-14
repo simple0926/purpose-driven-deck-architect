@@ -1,0 +1,40 @@
+{
+  "pack_id": "engineering-blueprint",
+  "name": "工程架构蓝图风 (Engineering Blueprint)",
+  "description": "面向技术架构宣讲、研发培训与系统重构评审：浅冷灰工程图纸底 + 钴蓝结构线 + 焦糖橙瓶颈标注，清晰呈现分层与数据流。",
+  "motion_tier": "T2",
+  "brand": {
+    "bg": "#F2F5F9",
+    "surface": "#FFFFFF",
+    "ink": "#0F172A",
+    "muted": "#475569",
+    "primary": "#0369A1",
+    "accent": "#D97706",
+    "border": "#94A3B8",
+    "heading_font": "PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif",
+    "body_font": "PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif",
+    "mono_font": "SF Mono, Menlo, Consolas, monospace",
+    "logo_text": "ARCHITECTURE SPEC",
+    "safe_margin_px": 72
+  },
+  "style": {
+    "archetype": "图解教学风",
+    "max_words_per_slide": 65,
+    "min_whitespace_pct": 35,
+    "tone": "精准、分层清晰、因果可追溯",
+    "do_rules": [
+      "架构页用清晰的横向流水线或分层拓扑展示上下游依赖",
+      "瓶颈指标与 SLA 阈值用高亮色直接标在节点旁"
+    ],
+    "dont_rules": [
+      "严禁把整张架构图贴成不可编辑的模糊截图",
+      "严禁用装饰性全大写英文副标充数"
+    ]
+  },
+  "layout": {
+    "cover_variant": "blueprint-grid",
+    "data_variant": "dual-column-matrix",
+    "architecture_variant": "horizontal-pipeline"
+  },
+  "frozen_slides": {}
+}

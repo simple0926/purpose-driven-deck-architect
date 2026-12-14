@@ -1,0 +1,40 @@
+{
+  "pack_id": "keynote-minimal-stage",
+  "name": "极简舞台发布会风 (Keynote Minimal Stage)",
+  "description": "面向产品发布会、战略宣讲与融资路演：深炭黑剧场画布 + 象牙白大字标题 + 琥珀金单一视觉焦点，大留白强张力。",
+  "motion_tier": "T2",
+  "brand": {
+    "bg": "#111317",
+    "surface": "#1B1F27",
+    "ink": "#F5F3EE",
+    "muted": "#9CA3AF",
+    "primary": "#EAB308",
+    "accent": "#F97316",
+    "border": "#2D3340",
+    "heading_font": "PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif",
+    "body_font": "PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif",
+    "mono_font": "SF Mono, Menlo, monospace",
+    "logo_text": "KEYNOTE",
+    "safe_margin_px": 88
+  },
+  "style": {
+    "archetype": "极简舞台风",
+    "max_words_per_slide": 35,
+    "min_whitespace_pct": 55,
+    "tone": "强反差、少字大屏、演讲者备注承接细节",
+    "do_rules": [
+      "每页只留 1 个核心数字或 1 句强判断，详细阐释全部写入 Speaker Notes",
+      "用明暗反差和空间留白代替多余边框与图标"
+    ],
+    "dont_rules": [
+      "严禁在暗底上堆砌密密麻麻的表格与 6 条以上 bullet",
+      "严禁静态底图用 CSS scale() 假装视频动效"
+    ]
+  },
+  "layout": {
+    "cover_variant": "center-stage",
+    "data_variant": "big-number-spotlight",
+    "architecture_variant": "horizontal-pipeline"
+  },
+  "frozen_slides": {}
+}
