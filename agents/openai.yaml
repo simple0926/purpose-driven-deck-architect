@@ -1,1 +1,6 @@
-# seed
+interface:
+  display_name: "目标驱动演示文稿架构师"
+  short_description: "去 AI 味叙事架构 + 3 套实景对比预览 + 离线 HTML 与原生可编辑 PPTX 双轨交付"
+  default_prompt: "使用 purpose-driven-deck-architect 规划并制作这份演示文稿：先锁定大纲与结论句标题，再给我 3 套风格对比预览，最后交付离线 HTML + Windows/WPS 原生可编辑 PPTX 并完成渲染质检。"
+policy:
+  allow_implicit_invocation: true
