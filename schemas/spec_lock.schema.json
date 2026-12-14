@@ -1,1 +1,56 @@
-# seed
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DeckSpecLock",
+  "type": "object",
+  "required": ["pack_id", "name", "brand", "style", "layout"],
+  "properties": {
+    "pack_id": { "type": "string", "minLength": 1 },
+    "name": { "type": "string", "minLength": 1 },
+    "description": { "type": "string" },
+    "motion_tier": { "type": "string", "enum": ["T1", "T2", "T3"] },
+    "brand": {
+      "type": "object",
+      "required": ["bg", "surface", "ink", "muted", "primary", "accent", "border", "heading_font", "body_font"],
+      "properties": {
+        "bg": { "type": "string" },
+        "surface": { "type": "string" },
+        "ink": { "type": "string" },
+        "muted": { "type": "string" },
+        "primary": { "type": "string" },
+        "accent": { "type": "string" },
+        "border": { "type": "string" },
+        "heading_font": { "type": "string" },
+        "body_font": { "type": "string" },
+        "mono_font": { "type": "string" },
+        "logo_text": { "type": "string" },
+        "safe_margin_px": { "type": "integer", "minimum": 32 }
+      }
+    },
+    "style": {
+      "type": "object",
+      "required": ["archetype", "max_words_per_slide", "min_whitespace_pct", "tone"],
+      "properties": {
+        "archetype": { "type": "string" },
+        "max_words_per_slide": { "type": "integer" },
+        "min_whitespace_pct": { "type": "integer" },
+        "tone": { "type": "string" },
+        "do_rules": { "type": "array", "items": { "type": "string" } },
+        "dont_rules": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "required": ["cover_variant", "data_variant", "architecture_variant"],
+      "properties": {
+        "cover_variant": { "type": "string", "enum": ["editorial-left", "split-band", "center-stage", "blueprint-grid"] },
+        "data_variant": { "type": "string", "enum": ["chart-left-insight-right", "big-number-spotlight", "chart-top-strip-bottom", "dual-column-matrix"] },
+        "architecture_variant": { "type": "string", "enum": ["horizontal-pipeline", "layered-stack", "hub-and-spoke", "two-lane-swim"] }
+      }
+    },
+    "frozen_slides": {
+      "type": "object",
+      "description": "Map of confirmed slide_id -> SHA-256 content hash locked against unintended edits",
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}
