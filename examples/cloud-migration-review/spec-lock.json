@@ -1,0 +1,43 @@
+{
+  "pack_id": "consulting-rational",
+  "name": "高密理性咨询风 (Consulting Rational)",
+  "description": "面向高层决策、立项预算、上线前预审：暖纸白底 + 深墨蓝主导 + 绛红数据强调，强结论标题与单图表注释，杜绝圆角 KPI 卡片堆砌。",
+  "motion_tier": "T1",
+  "brand": {
+    "bg": "#F8F7F4",
+    "surface": "#FFFFFF",
+    "ink": "#182230",
+    "muted": "#526071",
+    "primary": "#16324F",
+    "accent": "#C0392B",
+    "border": "#D5D9E0",
+    "heading_font": "PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif",
+    "body_font": "PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif",
+    "mono_font": "SF Mono, Menlo, Consolas, monospace",
+    "logo_text": "EXECUTIVE BRIEF",
+    "safe_margin_px": 72
+  },
+  "style": {
+    "archetype": "高密理性风",
+    "max_words_per_slide": 90,
+    "min_whitespace_pct": 30,
+    "tone": "克制、结论先行、证据驱动",
+    "do_rules": [
+      "核心数据页强制使用断言-证据结论句标题 + 单一主图表注释",
+      "数字采用等宽对齐（tabular-nums）并与中文正文拉开字重层级"
+    ],
+    "dont_rules": [
+      "严禁 4 等宽圆角 KPI 卡片 + 底部深色胶囊总结条",
+      "严禁紫蓝渐变发光阴影与无信息量名词标题"
+    ]
+  },
+  "layout": {
+    "cover_variant": "editorial-left",
+    "data_variant": "chart-left-insight-right",
+    "architecture_variant": "layered-stack"
+  },
+  "frozen_slides": {
+    "S01": "db09fb0dfc3b835c",
+    "S02": "1c8b575bc15aade8"
+  }
+}
